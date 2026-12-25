@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Splash screen background in dark mode -->
+    <color name="splash_background">#0F172A</color>
+
+    <!-- Semantic overrides for dark mode when referenced directly in layouts -->
+    <color name="bank_primary">#4D90FE</color>
+    <color name="bank_primary_variant">#2563EB</color>
+    <color name="bank_on_primary">#0F172A</color>
+
+    <color name="bank_secondary">#10B981</color>
+    <color name="bank_secondary_variant">#059669</color>
+    <color name="bank_on_secondary">#064E3B</color>
+
+    <color name="bank_background_light">#0F172A</color>
+    <color name="bank_surface_light">#1E293B</color>
+    <color name="bank_surface_variant_light">#334155</color>
+    <color name="bank_on_background_light">#F8FAFC</color>
+    <color name="bank_on_surface_light">#E2E8F0</color>
+    <color name="bank_on_surface_variant_light">#94A3B8</color>
+    <color name="bank_divider_light">#334155</color>
+</resources>

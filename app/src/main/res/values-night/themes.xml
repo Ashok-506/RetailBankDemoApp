@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme for Dark (Night) Mode -->
+    <style name="Theme.RetailBankDemoApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary -->
+        <item name="colorPrimary">@color/bank_primary_dark</item>
+        <item name="colorOnPrimary">@color/bank_on_primary_dark</item>
+
+        <!-- Secondary -->
+        <item name="colorSecondary">@color/bank_secondary_dark</item>
+        <item name="colorOnSecondary">@color/bank_on_secondary_dark</item>
+
+        <!-- Background -->
+        <item name="android:colorBackground">@color/bank_background_dark</item>
+        <item name="colorSurface">@color/bank_surface_dark</item>
+
+        <!-- System bars -->
+        <item name="android:statusBarColor">@color/bank_primary_variant_dark</item>
+        <item name="android:navigationBarColor">@color/bank_background_dark</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Splash.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_bank_logo</item>
+        <item name="windowSplashScreenAnimationDuration">400</item>
+        <item name="postSplashScreenTheme">@style/Theme.RetailBankDemoApp</item>
+    </style>
+    <style name="CircularImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

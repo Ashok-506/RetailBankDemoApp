@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.retailbankdemoapp.features.home.presentation.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_homeFrag_to_accountDetailsFrag"
+            app:destination="@id/accountDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/accountDetailsFragment"
+        android:name="com.example.retailbankdemoapp.features.home.account_details.AccountDetailsFragment"
+        android:label="Account Details">
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/paymentsFragment"
+        android:name="com.example.retailbankdemoapp.features.payments.presentation.PaymentsFragment"
+        android:label="Payments"
+        tools:layout="@layout/fragment_payments">
+
+        <argument
+            android:name="title"
+            android:defaultValue="Payments"
+            app:argType="string" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/cardsFragment"
+        android:name="com.example.retailbankdemoapp.features.cards.presentation.CardsFragment"
+        android:label="Cards"
+        tools:layout="@layout/fragment_cards">
+
+        <argument
+            android:name="title"
+            android:defaultValue="Cards"
+            app:argType="string" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.retailbankdemoapp.features.profile.presentation.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

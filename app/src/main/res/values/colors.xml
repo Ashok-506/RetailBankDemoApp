@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Retail Banking Primary Brand Palette -->
+    <color name="bank_primary">#0F4C81</color>
+    <color name="bank_primary_variant">#0B3A64</color>
+    <color name="bank_on_primary">#FFFFFF</color>
+    <color name="splash_background">#FFFFFF</color>
+
+    <color name="bank_primary_dark">#4D90FE</color>
+    <color name="bank_primary_variant_dark">#2563EB</color>
+    <color name="bank_on_primary_dark">#0F172A</color>
+
+    <!-- Secondary / Financial Accent Palette -->
+    <color name="bank_secondary">#00875A</color>
+    <color name="bank_secondary_variant">#006644</color>
+    <color name="bank_on_secondary">#FFFFFF</color>
+
+    <color name="bank_secondary_dark">#10B981</color>
+    <color name="bank_on_secondary_dark">#064E3B</color>
+
+    <!-- Light Mode Backgrounds & Surfaces -->
+    <color name="bank_background_light">#F8F9FA</color>
+    <color name="bank_surface_light">#FFFFFF</color>
+    <color name="bank_surface_variant_light">#F1F5F9</color>
+    <color name="bank_on_background_light">#0F172A</color>
+    <color name="bank_on_surface_light">#1E293B</color>
+    <color name="bank_on_surface_variant_light">#64748B</color>
+
+    <!-- Dark Mode Backgrounds & Surfaces -->
+    <color name="bank_background_dark">#0F172A</color>
+    <color name="bank_surface_dark">#1E293B</color>
+    <color name="bank_surface_variant_dark">#334155</color>
+    <color name="bank_on_background_dark">#F8FAFC</color>
+    <color name="bank_on_surface_dark">#E2E8F0</color>
+    <color name="bank_on_surface_variant_dark">#94A3B8</color>
+
+    <!-- Utility & Status Colors (Shared) -->
+    <color name="bank_success">#10B981</color>
+    <color name="bank_error">#EF4444</color>
+    <color name="bank_warning">#F59E0B</color>
+    <color name="bank_divider_light">#E2E8F0</color>
+    <color name="bank_divider_dark">#334155</color>
+</resources>
